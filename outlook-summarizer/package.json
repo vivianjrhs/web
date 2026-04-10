@@ -1,0 +1,20 @@
+{
+  "name": "outlook-email-summarizer",
+  "version": "1.0.0",
+  "description": "自動摘要 Outlook 郵件，支援中英對照翻譯",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "fetch-now": "node scripts/fetch-now.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@azure/msal-node": "^2.16.0",
+    "@microsoft/microsoft-graph-client": "^3.0.7",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "node-cron": "^3.0.3"
+  }
+}

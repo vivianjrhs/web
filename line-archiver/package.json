@@ -1,0 +1,16 @@
+{
+  "name": "line-message-archiver",
+  "version": "1.0.0",
+  "description": "LINE 群組訊息圖片每日自動歸檔系統",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js"
+  },
+  "dependencies": {
+    "@line/bot-sdk": "^9.6.0",
+    "express": "^4.21.0",
+    "node-cron": "^3.0.3",
+    "dotenv": "^16.4.5"
+  }
+}
